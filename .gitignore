@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Java / Build outputs
+*.class
+target/
+out/
+build/
+
+# IDE
+.vscode/
+.idea/
